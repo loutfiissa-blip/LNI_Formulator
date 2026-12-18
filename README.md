@@ -2,6 +2,23 @@
 
 A free standalone Windows application for paint and coatings formulation, designed for paint chemists, formulators, and technicians.
 
+## About Paints and Coatings Formulator
+
+Paints and Coatings Formulator is free Windows paint formulation software developed for paint chemists, coatings formulators, laboratory technicians, and technical service professionals.
+
+The software provides tools for:
+- Paint formulation calculations
+- Raw material management
+- Formulation cost calculations
+- VOC calculations
+- Volume and weight solids calculations
+- Pigment Volume Concentration (PVC)
+- Pigment-to-binder ratios
+
+It is a practical paint formulation calculator and coatings technology tool for the paint industry.
+
+**Search keywords:** Free paint formulation software, paint chemistry software, coatings formulation calculator, VOC calculator, PVC calculator, paint cost calculator.
+
 ## Download
 
 [Download Paints and Coatings Formulator 4.0.3](https://github.com/loutfiissa-blip/LNI_Formulator/releases/download/4.0.3/PaintsAndCoatingsFormulator_4.0.3.zip)
