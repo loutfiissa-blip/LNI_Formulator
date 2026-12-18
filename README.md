@@ -27,7 +27,8 @@ Main Features
 - Weight solids and volume solids
 - Pigment Volume Concentration (PVC)
 - Pigment-to-binder Ratio by weight calculations
-  Pigment-to-Binder Ratio by volume calculations
+- Pigment-to-Binder Ratio by volume calculations
+  
 
 Installation
 1. Download the ZIP package.
