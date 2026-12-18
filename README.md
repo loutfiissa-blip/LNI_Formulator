@@ -52,6 +52,7 @@ Distribution
 This application is provided free of charge.
 
 Support The Project
+
 Users who find this software useful may voluntarily support its continued development through the Donate with PayPal button included in the application.
 
 Disclaimer
