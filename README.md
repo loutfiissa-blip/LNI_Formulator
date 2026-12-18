@@ -10,15 +10,14 @@ A free standalone Windows application for paint and coatings formulation, design
 
 ## Software Support
 
-If you find this software useful, you are welcome to support its continued development through PayPal. Support is entirely voluntary.
+Users who find this software useful may voluntarily support its continued development through the Donate with PayPal button included in the application.
 
 
-
-About
+## About
 
 A free Windows application designed for paint and coatings chemists, formulators, and technicians.
 
-Main Features
+## Main Features
 - Paint formulation calculations
 - Raw materials database
 - Weight and volume calculations
@@ -30,13 +29,13 @@ Main Features
 - Pigment-to-Binder Ratio by volume calculations
   
 
-Installation
+## Installation
 1. Download the ZIP package.
 2. Extract all files into a folder on your computer.
 3. Locate and run PaintsAndCoatingsFormulator.exe.
 4. Keep the application files together.
 
-Raw Materials Database
+## Raw Materials Database
 The application uses RawMaterials.csv as its raw-material database.
 
 Copy RawMaterials.csv into:
@@ -45,17 +44,14 @@ Documents\PaintsAndCoatingsFormulator
 
 Create this folder if it does not already exist.
 
-System Requirements
+## System Requirements
 Windows 10 or Windows 11, 64-bit.
 
-Distribution
+## Distribution
 This application is provided free of charge.
 
-Support The Project
 
-Users who find this software useful may voluntarily support its continued development through the Donate with PayPal button included in the application.
-
-Disclaimer
+## Disclaimer
 This software is provided free of charge, as-is, without any warranty or guarantee, express or implied. The author assumes no responsibility for any damages or losses resulting from its use.
 
 Users are responsible for verifying all formulation calculations and results before practical application.
