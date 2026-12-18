@@ -56,7 +56,7 @@ This software is provided free of charge, as-is, without any warranty or guarant
 
 Users are responsible for verifying all formulation calculations and results before practical application.
 
-**Developed by:** Loutfi (Lou) Issa
-**Publisher:** LNI Technical Service
+## Developed by: Loutfi (Lou) Issa
+## Publisher:LNI Technical Service
 
 
