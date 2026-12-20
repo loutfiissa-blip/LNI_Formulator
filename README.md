@@ -1,4 +1,4 @@
-# Paints and Coatings Formulator 4.0.3
+# LNI Paints and Coatings Formulator 4.0.3
 
 A free standalone Windows application for paint and coatings formulation, designed for paint chemists, formulators, and technicians.
 
