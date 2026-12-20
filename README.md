@@ -1,7 +1,23 @@
 # LNI Paints and Coatings Formulator 4.0.3
 
-A free standalone Windows application for paint and coatings formulation, designed for paint chemists, formulators, and technicians.
+LNI Paints and Coatings Formulator 4.0.3 is free, independent desktop software for Windows, developed for paint chemists, coatings formulators, paint technicians, and laboratory professionals.
 
+The software provides practical tools for paint formulation, raw material management, formulation calculations, and coating cost evaluation.
+
+## Main Features
+
+- Paint formulation and raw material management.
+- Pigment Volume Concentration (PVC) calculations.
+- Volatile Organic Compounds (VOC) calculations.
+- Weight solids and volume solids calculations.
+- Raw material density and volume calculations.
+- Formulation cost calculations.
+- Pigment-to-binder ratios by weight and volume.
+- Formulation analysis and technical evaluation.
+
+Developed by: Loutfi (Lou) Issa
+
+Publisher: LNI Technical Service
 ## About Paints and Coatings Formulator
 
 Paints and Coatings Formulator is free Windows paint formulation software developed for paint chemists, coatings formulators, laboratory technicians, and technical service professionals.
