@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Understanding PVC, VOC and Solids Calculations in Paint Formulation | LNI</title>
+
+<meta name="description" content="Learn how PVC, VOC, weight solids and volume solids are calculated in paint formulation. A practical technical guide for paint chemists and coatings formulators.">
+
+<meta name="robots" content="index, follow">
+
+<link rel="canonical" href="https://loutfiissa-blip.github.io/LNI_Formulator/paint-formulation-calculations.html">
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    max-width: 950px;
+    margin: 35px auto;
+    padding: 20px;
+    color: #333;
+}
+h1, h2 {
+    color: #17365D;
+}
+h1 {
+    line-height: 1.3;
+}
+a {
+    color: #145DA0;
+}
+.footer {
+    margin-top: 40px;
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Understanding PVC, VOC and Solids Calculations in Paint Formulation</h1>
+<p><strong>A Practical Technical Guide for Paint Chemists and Coatings Formulators</strong></p>
+</header>
+
+<main>
+
+<h2>Introduction</h2>
+
+<p>
+Paint formulation involves more than selecting pigments, binders,
+solvents and additives. Accurate calculations are essential for
+understanding coating properties, controlling formulation costs,
+and achieving consistent product performance.
+</p>
+
+<p>
+Among the most important formulation parameters are Pigment Volume
+Concentration (PVC), volatile organic compounds (VOC), weight solids
+and volume solids.
+</p>
+
+<h2>1. Pigment Volume Concentration (PVC)</h2>
+
+<p>
+Pigment Volume Concentration, commonly known as PVC, represents the
+percentage of the total non-volatile coating volume occupied by
+pigments and extender pigments.
+</p>
+
+<p>
+PVC is calculated using the following equation:
+</p>
+
+<p><strong>PVC (%) = Pigment Volume / (Pigment Volume + Binder Solids Volume) × 100</strong></p>
+
+<p>
+PVC is an important parameter because it influences coating
+appearance, durability, gloss, permeability and mechanical properties.
+</p>
+
+<h2>2. Weight Solids and Volume Solids</h2>
+
+<p>
+Weight solids represent the percentage of the coating's total weight
+that remains after the volatile components have evaporated.
+</p>
+
+<p>
+<strong>Weight Solids (%) = Non-volatile Weight / Total Wet Weight × 100</strong>
+</p>
+
+<p>
+Volume solids represent the percentage of the original wet coating
+volume that remains as dry film.
+</p>
+
+<p>
+Volume solids are particularly useful when calculating theoretical
+film thickness and estimating coating coverage.
+</p>
+
+<h2>3. Volatile Organic Compounds (VOC)</h2>
+
+<p>
+VOC is an important environmental and regulatory parameter in paint
+and coatings formulation.
+</p>
+
+<p>
+VOC calculations depend on the volatile components present in the
+formulation and the applicable regulatory definition and test method.
+</p>
+
+<p>
+A common expression for VOC concentration is grams per litre (g/L).
+The calculation must account for the applicable exclusions and
+the relevant coating volume basis.
+</p>
+
+<h2>4. Importance of Accurate Raw Material Data</h2>
+
+<p>
+Reliable formulation calculations require accurate raw material
+information, including:
+</p>
+
+<ul>
+<li>Material density</li>
+<li>Purchase price</li>
+<li>VOC content</li>
+<li>Percentage solids</li>
+<li>Material classification</li>
+</ul>
+
+<p>
+Incorrect raw material data can produce misleading formulation
+calculations and affect product development decisions.
+</p>
+
+<h2>5. Using Software for Paint Formulation Calculations</h2>
+
+<p>
+Formulation software can simplify routine calculations and help
+chemists evaluate formulations more efficiently.
+</p>
+
+<p>
+LNI Paints and Coatings Formulator is a free Windows application
+developed for paint chemists, coatings formulators, technicians
+and laboratory professionals.
+</p>
+
+<p>
+The application provides practical tools for calculating PVC,
+VOC, solids content, formulation costs and other important
+coating parameters.
+</p>
+
+<h2>Conclusion</h2>
+
+<p>
+Understanding PVC, VOC, weight solids and volume solids is
+fundamental to effective paint formulation. Accurate calculations,
+combined with reliable raw material data, help coatings professionals
+develop and evaluate formulations with greater confidence.
+</p>
+
+<h2>Download the Free Formulation Software</h2>
+
+<p>
+You can download LNI Paints and Coatings Formulator 4.0.3
+free of charge from GitHub.
+</p>
+
+<p>
+<a href="https://github.com/loutfiissa-blip/LNI_Formulator/releases/download/4.0.3/PaintsAndCoatingsFormulator_4.0.3.zip">
+<strong>Download LNI Paints and Coatings Formulator 4.0.3</strong>
+</a>
+</p>
+
+<p>
+<a href="https://loutfiissa-blip.github.io/LNI_Formulator/">
+Visit the LNI Technical Service website
+</a>
+</p>
+
+</main>
+
+<footer class="footer">
+<p>Developed by: Loutfi (Lou) Issa</p>
+<p>Publisher: LNI Technical Service</p>
+<p>© 2026 LNI Technical Service</p>
+</footer>
+
+</body>
+</html>
